@@ -1,0 +1,12 @@
+Basic Quiz App.
+1. Starts
+3. Loads the Questions from the quiz.json file.
+2. The user the prompted with questions.
+3. The user answers the question given
+4. The user's answer is checked in the JSON file
+5. If answer is correct then reward a point
+6. If wrong then give the correct answer and move on ( Apply step 7.)
+7. Asks user for continuation after every qn.( After 5 questions )
+8. If user decide to quit. then break the loop.
+9. Display the final score.
+10. stop.
